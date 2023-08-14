@@ -31,5 +31,5 @@ screen -ls
 
 ```
 Ctrl+a
-X
+k
 ```
